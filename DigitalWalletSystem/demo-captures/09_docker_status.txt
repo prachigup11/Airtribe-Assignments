@@ -1,0 +1,4 @@
+NAME                             IMAGE                        COMMAND                  SERVICE    CREATED             STATUS                       PORTS
+digitalwalletsystem-api-1        digitalwalletsystem-api      "docker-entrypoint.s…"   api        37 minutes ago      Up 36 minutes                0.0.0.0:3000->3000/tcp, [::]:3000->3000/tcp
+digitalwalletsystem-postgres-1   postgres:15                  "docker-entrypoint.s…"   postgres   About an hour ago   Up About an hour (healthy)   0.0.0.0:5432->5432/tcp, [::]:5432->5432/tcp
+digitalwalletsystem-worker-1     digitalwalletsystem-worker   "docker-entrypoint.s…"   worker     37 minutes ago      Up 36 minutes                3000/tcp
