@@ -16,5 +16,6 @@ The script creates and selects the `bookmyshow_demo` database, creates the table
 
 - [`sql/bookmyshow.sql`](sql/bookmyshow.sql): executable DDL, sample records, and the P2 query.
 - [`docs/Schema_and_Queries.md`](docs/Schema_and_Queries.md): entity/table descriptions, sample rows, normalization, locking strategy, and P2 query explanation.
+- [`docs/Schema_and_Queries.pdf`](docs/Schema_and_Queries.pdf): paginated PDF version for convenient reading.
 
 All show datetimes are stored as local theatre time (`DATETIME`); each theatre stores its IANA timezone. The application converts user-selected local dates using that timezone. Do not compare a theatre-local date against a UTC date without first converting the boundaries.
